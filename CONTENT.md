@@ -38,9 +38,10 @@ Because I'm tired of apps that track you, platforms that own your data, and a we
 - **[SpendX](https://spendx.neo21.io)** — Private, frictionless expense tracking.
 - **[Kcal](https://kcal.neo21.io)** — The world's simplest calorie tracker.
 - **[Daylight](https://daylight.neo21.io)** — Track sunrise, sunset, and daylight hours worldwide.
+- **[Quote Vault](https://quotes.neo21.io)** — Collect, organize, and keep quotes that matter.
 
 ---
 
 _It's time to build the world we want to live in._
 
-<sub>Auto-generated from source on 2026-11-19.</sub>
+<sub>Auto-generated from source on 2026-12-02.</sub>
