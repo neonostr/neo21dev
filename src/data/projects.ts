@@ -140,6 +140,13 @@ export const projects: Project[] = [
     category: "nostr",
     url: "https://nostrpad.neo21.io",
   },
+  {
+    id: "16",
+    name: "Quote Vault",
+    description: "Collect, organize, and keep quotes that matter.",
+    category: "other",
+    url: "https://quotes.neo21.io",
+  },
 ];
 
 export const featuredProjects = projects
