@@ -44,4 +44,4 @@ Because I'm tired of apps that track you, platforms that own your data, and a we
 
 _It's time to build the world we want to live in._
 
-<sub>Auto-generated from source on 2026-12-02.</sub>
+<sub>Auto-generated from source on 2026-12-21.</sub>
